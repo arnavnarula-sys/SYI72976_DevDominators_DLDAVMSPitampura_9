@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Crafts & Techniques • Living Heritage Walks</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="logo">
+        <span class="logo-mark">✶</span>
+        <span class="logo-text">Living Heritage Walks</span>
+      </div>
+      <nav class="site-nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="directory.html" class="nav-link">Artisan Directory</a>
+        <a href="walks.html" class="nav-link">AR Walks</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="support.html" class="nav-link btn-ghost">Support</a>
+        <a href="admin.html" class="nav-link nav-admin">Admin</a>
+      </nav>
+    </header>
+
+    <main class="page">
+      <div class="page-inner">
+        <header class="page-header">
+          <div>
+            <h1>Crafts & techniques</h1>
+            <p>Documentation for techniques, processes, and histories behind each craft.</p>
+          </div>
+        </header>
+
+        <section class="page-two-column">
+          <article class="panel">
+            <h2 id="craft-title">Select a craft</h2>
+            <p id="craft-summary" style="font-size:14px;color:var(--muted);">
+              Use the list on the right to load techniques and historical notes.
+            </p>
+            <hr class="divider-soft" />
+            <h3>Techniques</h3>
+            <p id="craft-techniques" style="font-size:13px;color:var(--muted);"></p>
+            <h3>Materials & tools</h3>
+            <p id="craft-materials" style="font-size:13px;color:var(--muted);"></p>
+            <h3>History & context</h3>
+            <p id="craft-history" style="font-size:13px;color:var(--muted);"></p>
+          </article>
+          <aside class="panel">
+            <h2>Craft index</h2>
+            <input
+              type="search"
+              id="craft-search"
+              class="filter-input"
+              placeholder="Search crafts"
+              style="width:100%;margin-bottom:8px;"
+            />
+            <div id="craft-list" style="max-height:360px;overflow:auto;font-size:13px;"></div>
+          </aside>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <span>© <span id="year"></span> Living Heritage Walks</span>
+      <span>Every technique tells a story.</span>
+    </footer>
+
+    <script src="js/app.js"></script>
+    <script src="js/crafts.js"></script>
+  </body>
+</html>
+
+

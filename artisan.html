@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Artisan Profile • Living Heritage Walks</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="logo">
+        <span class="logo-mark">✶</span>
+        <span class="logo-text">Living Heritage Walks</span>
+      </div>
+      <nav class="site-nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="directory.html" class="nav-link">Artisan Directory</a>
+        <a href="walks.html" class="nav-link">AR Walks</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="support.html" class="nav-link btn-ghost">Support</a>
+        <a href="admin.html" class="nav-link nav-admin">Admin</a>
+      </nav>
+    </header>
+
+    <main class="page">
+      <div class="page-inner">
+        <section class="page-two-column" id="artisan-profile">
+          <article class="panel">
+            <header>
+              <div style="display:flex;align-items:center;gap:12px;margin-bottom:10px;">
+                <div
+                  id="artisan-avatar"
+                  class="card-artisan-avatar skeleton"
+                  aria-hidden="true"
+                ></div>
+                <div>
+                  <h1 id="artisan-name" style="margin:0;font-size:22px;">Loading…</h1>
+                  <div id="artisan-craft" class="pill-tag" style="margin-top:4px;">Craft</div>
+                </div>
+              </div>
+              <div class="meta" style="font-size:12px;color:var(--muted);">
+                <span id="artisan-location"></span> ·
+                <span id="artisan-rating"></span>
+              </div>
+            </header>
+            <hr class="divider-soft" />
+            <section>
+              <h2>Story</h2>
+              <p id="artisan-bio" style="font-size:14px;color:var(--muted);">
+                This artisan's story will load from the Bolt database.
+              </p>
+            </section>
+            <hr class="divider-soft" />
+            <section>
+              <h2>Gallery</h2>
+              <div id="artisan-gallery" class="gallery-row"></div>
+            </section>
+            <hr class="divider-soft" />
+            <section>
+              <h2>Techniques & materials</h2>
+              <p id="artisan-techniques" style="font-size:13px;color:var(--muted);"></p>
+            </section>
+          </article>
+
+          <aside class="panel">
+            <h2>Visit & support</h2>
+            <div class="map-placeholder" id="artisan-map">
+              Map showing studio and nearby AR walk stops will appear here.
+            </div>
+            <section class="support-cta">
+              <button class="btn-primary" id="btn-book-visit">Book a workshop or visit</button>
+              <button class="btn-secondary" id="btn-open-shop">View products & shop</button>
+              <button class="btn-ghost" id="btn-donate">Donate to this tradition</button>
+            </section>
+            <p class="note" style="margin-top:8px;">
+              These buttons are wired to <code>support_options</code> records and external links
+              (shop, donation page, maps).
+            </p>
+            <hr class="divider-soft" />
+            <section>
+              <h3>Contact</h3>
+              <p id="artisan-contact" style="font-size:13px;color:var(--muted);"></p>
+            </section>
+            <section>
+              <h3>On social</h3>
+              <p id="artisan-social" style="font-size:13px;color:var(--muted);"></p>
+            </section>
+          </aside>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <span>© <span id="year"></span> Living Heritage Walks</span>
+      <span>Every walk is an archive in motion.</span>
+    </footer>
+
+    <script src="js/app.js"></script>
+    <script src="js/artisan.js"></script>
+  </body>
+</html>
+
+

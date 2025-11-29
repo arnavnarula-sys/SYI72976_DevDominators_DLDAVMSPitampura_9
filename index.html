@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Living Heritage Walks</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="logo">
+        <span class="logo-mark">✶</span>
+        <span class="logo-text">Living Heritage Walks</span>
+      </div>
+      <nav class="site-nav">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="directory.html" class="nav-link">Artisan Directory</a>
+        <a href="walks.html" class="nav-link">AR Walks</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="support.html" class="nav-link btn-ghost">Support</a>
+        <a href="admin.html" class="nav-link nav-admin">Admin</a>
+      </nav>
+    </header>
+
+    <main class="page page-landing">
+      <section class="hero">
+        <div class="hero-content">
+          <h1>Walk with the artisans who keep our heritage alive.</h1>
+          <p>
+            Discover craft masters, hear their stories in augmented reality, and find simple ways to
+            visit, buy, and support their work.
+          </p>
+          <div class="hero-actions">
+            <a href="directory.html" class="btn-primary">Explore artisans</a>
+            <a href="walks.html" class="btn-secondary">Start an AR walk</a>
+          </div>
+          <div class="hero-meta">
+            <span>Community-led</span>
+            <span>GPS-based AR stories</span>
+            <span>Direct artisan support</span>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="card-hero">
+            <div class="card-hero-media skeleton"></div>
+            <div class="card-hero-body">
+              <h3>Old Town Craft Trail</h3>
+              <p>Follow a sunset walk through weaving ateliers and copper workshops.</p>
+              <div class="chip-row">
+                <span class="chip">12 AR stops</span>
+                <span class="chip">2.4 km</span>
+                <span class="chip chip-soft">Family friendly</span>
+              </div>
+            </div>
+          </div>
+          <div class="card-hero-secondary">
+            <div class="row">
+              <span class="label">Artisans onboarded</span>
+              <span class="value" id="stat-artisans">–</span>
+            </div>
+            <div class="row">
+              <span class="label">Craft traditions</span>
+              <span class="value" id="stat-crafts">–</span>
+            </div>
+            <div class="row">
+              <span class="label">Walks taken</span>
+              <span class="value" id="stat-walks">–</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <header class="section-header">
+          <h2>How it works</h2>
+          <p>Three simple layers that connect local craft knowledge with curious visitors.</p>
+        </header>
+        <div class="grid-3">
+          <article class="card">
+            <h3>1. Artisan directory</h3>
+            <p>
+              A living map of craft masters, searchable by technique, neighborhood, and heritage
+              tradition.
+            </p>
+          </article>
+          <article class="card">
+            <h3>2. AR heritage walks</h3>
+            <p>
+              GPS-triggered stories, archival photos, and process videos revealed as you walk
+              through the city.
+            </p>
+          </article>
+          <article class="card">
+            <h3>3. Support options</h3>
+            <p>
+              Clear calls to action to visit studios, book workshops, buy directly, or donate to
+              local initiatives.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section-alt">
+        <header class="section-header">
+          <h2>Built for craftspeople and cultural organizations</h2>
+        </header>
+        <div class="grid-2">
+          <article class="card">
+            <h3>For artisans</h3>
+            <ul class="list-check">
+              <li>Simple profiles with photos, techniques, and visiting info</li>
+              <li>Links to your existing shop or marketplace</li>
+              <li>Optional booking form for workshops or studio visits</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>For partners</h3>
+            <ul class="list-check">
+              <li>Configurable AR walks that embed into your own website</li>
+              <li>Analytics for walk engagement and support actions</li>
+              <li>CSV import for existing artisan and route datasets</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <header class="section-header">
+          <h2>Start exploring</h2>
+        </header>
+        <div class="cta-row">
+          <a href="directory.html" class="btn-primary">Browse artisans</a>
+          <a href="walks.html" class="btn-secondary">Preview AR walks</a>
+          <a href="support.html" class="btn-ghost">Ways to support</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>© <span id="year"></span> Living Heritage Walks</span>
+      <span>Made with care for craft communities.</span>
+    </footer>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>
+
+

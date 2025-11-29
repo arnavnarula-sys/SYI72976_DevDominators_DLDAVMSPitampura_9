@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Artisan Directory • Living Heritage Walks</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="logo">
+        <span class="logo-mark">✶</span>
+        <span class="logo-text">Living Heritage Walks</span>
+      </div>
+      <nav class="site-nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="directory.html" class="nav-link active">Artisan Directory</a>
+        <a href="walks.html" class="nav-link">AR Walks</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="support.html" class="nav-link btn-ghost">Support</a>
+        <a href="admin.html" class="nav-link nav-admin">Admin</a>
+      </nav>
+    </header>
+
+    <main class="page">
+      <div class="page-inner">
+        <header class="page-header">
+          <div>
+            <h1>Artisan directory</h1>
+            <p>
+              Browse craftspeople by technique, neighborhood, or rating. Data is loaded from the
+              Bolt database.
+            </p>
+          </div>
+        </header>
+
+        <section class="filters" aria-label="Directory filters">
+          <input
+            type="search"
+            id="filter-search"
+            class="filter-input"
+            placeholder="Search by artisan, craft, or location"
+          />
+          <select id="filter-craft" class="filter-select">
+            <option value="">All craft types</option>
+          </select>
+          <select id="filter-location" class="filter-select">
+            <option value="">All locations</option>
+          </select>
+          <select id="filter-rating" class="filter-select">
+            <option value="">Any rating</option>
+            <option value="4.5">4.5 ★ and up</option>
+            <option value="4.0">4.0 ★ and up</option>
+          </select>
+        </section>
+
+        <section aria-live="polite">
+          <div id="directory-grid" class="directory-grid"></div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <span>© <span id="year"></span> Living Heritage Walks</span>
+      <span>Support artisans, not algorithms.</span>
+    </footer>
+
+    <script src="js/app.js"></script>
+    <script src="js/directory.js"></script>
+  </body>
+</html>
+
+
